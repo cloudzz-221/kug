@@ -96,7 +96,7 @@ public class LyricsRenderer {
         if (!preview && !ls.visibleNow()) { cur = prev = null; return; }
 
         long now = System.currentTimeMillis();
-        Vec3d cam = mc.gameRenderer.getCamera().getPos();
+        Vec3d cam = mc.gameRenderer.getCamera().getCameraPos();
         Content c = preview ? sample(now) : live();
 
         if (c == null) {
