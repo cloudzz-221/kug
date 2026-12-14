@@ -350,8 +350,7 @@ public class ConfigScreen extends Screen {
 
         // content
         Gfx.roundRect(ctx, CX, CY, CW, CH, 10, 0x10FFFFFF);
-        int sx1 = Math.round(panelX + CX * ps), sy1 = Math.round(panelY + CY * ps);
-        ctx.enableScissor(sx1, sy1, Math.round(panelX + (CX + CW) * ps), Math.round(panelY + (CY + CH) * ps));
+        ctx.enableScissor(CX, CY, CX + CW, CY + CH);
         Matrix3x2fStack m = ctx.getMatrices();
         m.pushMatrix();
         float pe = pageAnim * pageAnim * (3f - 2f * pageAnim);
